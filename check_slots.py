@@ -17,7 +17,7 @@ PASSWORD   = os.environ["ELICENSE_PASSWORD"]
 LINE_TOKEN = os.environ["LINE_CHANNEL_ACCESS_TOKEN"]
 
 # この日付「以前（当日を含む）」の空き枠を通知する（YYYYMMDD）
-DEADLINE = "20261206"
+DEADLINE = "20261225"
 
 WEEKS_TO_CHECK = 5   # 今週 + 4週先まで確認
 
